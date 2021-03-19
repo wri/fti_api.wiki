@@ -18,6 +18,6 @@ Or, as we call them in the data base, **[operators](https://github.com/Vizzualit
 ### Producer profile:
 Of course we also have a producers profile where the info is displayed in 4 tabs:
  - Overview with a basic description of the operator and observations by category.
- - Documentation with a list of the producer's documents separated by legal categories, a pie chart displaying docs x status and a timeline that displays the evolution of the documentation.
+ - Documentation with a list of the producer's documents separated by legal categories, a pie chart displaying docs x status and a [timeline that displays the evolution of the documentation](https://github.com/Vizzuality/fti_api/wiki/OTP-and-the-time-traveling-paradox).
  - Observations with a list of, obviously, observations.
  - Forest management units with all the producer's fmus in a map. 
