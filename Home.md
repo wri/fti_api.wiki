@@ -7,7 +7,7 @@ The aim of the OTP project is to incetivate legal timber by improving access to 
 As a user of the platform you will have access to information through Countries, Producers and Observations.
 
 ## Producers
-Or, as we call them in the data base, **operators**, there is an always present *search producers* box in the navbar and 2 main views linked in the producers dropdown menu:
+Or, as we call them in the data base, **[operators](https://github.com/Vizzuality/fti_api/blob/a9c27d0998d721f94e6eec2136a6298dbc3b6674/app/models/operator.rb)**, there is an always present *search producers* box in the navbar and 2 main views linked in the producers dropdown menu:
 ### Transparency ranking:
  - A list of producers ordered by ranking with filters.
  - A map view with all the FMUS.
